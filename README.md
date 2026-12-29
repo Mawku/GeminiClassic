@@ -2,10 +2,10 @@
   <img src="assets/gemini.png" width="114" height="114" alt="Gemini app icon with a four-color star on a blue background">
 </p>
 
-<h1 align="center">Gemini for iOS 6</h1>
+<h1 align="center">Gemini for 32bit apple devices</h1>
 
 <p align="center">
-  An unofficial native Gemini client for iOS 6<br>
+  An unofficial native Gemini client for iOS 6(for now)<br>
 </p>
 
 Chat, ask questions about photos, or talk to Gemini on your iPod touch. The app connects directly to Google over Wi-Fi using your own Gemini API key. You don’t need a computer running as a server.
